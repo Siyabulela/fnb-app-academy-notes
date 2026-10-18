@@ -1,0 +1,10 @@
+fname= str(input("Enter your first name: "))
+sname= str(input("Enter your last name: "))
+age= int(input("Enter your age: "))
+fnumber= float(input("Enter your favorite number: "))
+
+print(f"--------------------")
+print(f"Welcome, {fname.upper() + " " + sname.title()}")
+print(f"You are {int(age) * 12} months old.")
+print(f"Your favorite number was {fnumber}, and when rounded to two decimal places, it is {round(fnumber, 2)}")
+print(f"Data types for each collected values. \n1. First name is {type(fname)}. \n2. Last Name is {type(fname)}. \n3. Age is {type(age)}, and \n5. Favorite number is {type(fnumber)}")
