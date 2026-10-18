@@ -4,10 +4,10 @@ My learning journey through the [FNB App Academy](https://www.appacademy.co.za/)
 
 ## How to run
 
-Each file is a standalone script. Run any of them with:
+The Python exercises live in `exercises/` and the module notes in `notes/`. Each exercise is a standalone script. Run any of them with:
 
 ```bash
-python3 <filename>.py
+python3 exercises/<filename>.py
 ```
 
 ## Lessons
