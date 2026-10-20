@@ -106,3 +106,62 @@ Phase 2 concepts carry into Phase 3:
 - **Target market:** who specifically would pay for or use it.
 
 Every core feature should trace back to one of these. A feature that supports neither goes to **Could-have or Won't-have**, however fun it would be to build.
+
+---
+
+## Worked example: a community events app (Design Thinking video 2)
+
+The whole process applied to one idea: an events finder for young people in South African townships.
+
+| Stage | Applied to the example |
+|---|---|
+| **Empathise** | Users are 16 to 25, living in a township. They hear about sports days, career workshops and music nights through WhatsApp groups and word of mouth, so they often find out too late. They have a smartphone but little data. Persona: 19, lives in Soweto, wants to find local events without burning data. |
+| **Define** | *Young people in South African townships miss out on local events because there is no simple, data-light way to discover what is happening near them.* It names the user and the problem, nothing else. |
+| **Ideate** | List without judging: events sorted by date, a map view, category filters, reminders, a data-light text-only mode. |
+| **Evaluate** | For each idea ask: can I build it with my skills and time? Does it solve the problem? Does it work on limited data? The date-sorted text list passes all three, so it becomes the core. |
+| **Prototype** | Three hand-drawn screens: **Home** (event titles + category filters), **Event details** (address, time, organiser, description), **About** (what the app is for). |
+
+Reminders were dropped from the prototype: useful, but the phone's own alarm already covers it, so it is a nice-to-have, not a need.
+
+Link back to Phase 2: target market is township youth, value proposition is **data-light community event discovery**. Design thinking and entrepreneurship are one process, not two.
+
+---
+
+## Wireframes in practice (Design Thinking video 3)
+
+A **wireframe** is a simple, low-detail visual plan of a screen: what goes where, and what happens when you tap something. Boxes, labels and arrows are enough. Colours, fonts and images are optional extras.
+
+- Usually made by UI/UX designers and handed to programmers to build.
+- **Low fidelity:** paper, Balsamiq. **Higher fidelity:** Figma (real buttons, colour, shapes). Also Canva, MockFlow, Miro.
+- Any tool is allowed. Paper is fastest; Figma gives a better feel for the finished app.
+
+---
+
+## Inclusive design: the four principles
+
+In South Africa inclusive design is essential, not optional: many languages and cultures, different abilities, and connections from 2G to 5G.
+
+| Principle | What it means |
+|---|---|
+| **Contrast** | Text must stand out from its background. Never very light grey text on white. |
+| **Font size** | People's eyesight differs. Body text should not go below about **14 pt**. If users squint, they don't come back. |
+| **Plain language** | Short, familiar words, especially on buttons: **Search** not "Initiate Query Submission", **Next**, **Back**. |
+| **Data efficiency** | Every image and video costs the user data. Keep heavy media off screens people can't avoid. Most users buy data; not everyone has Wi-Fi. |
+
+---
+
+## Capstone scoping and design brief
+
+Split features into **must-have** (the app is pointless without it) and **nice-to-have** (helpful, but the app still solves the problem without it). In the events app the list and the category filter are must-haves; reminders are nice-to-have.
+
+Test for each feature: *does it solve a crucial part of the problem, and can the app work without it?* If the app works without it, it is nice-to-have.
+
+Pick **no more than three must-have features** for the capstone.
+
+The **capstone design brief** contains:
+1. Problem statement
+2. Target user
+3. Three core features
+4. Screen flow sketch (paper or a wireframe tool)
+5. Inclusive design considerations
+6. Build plan for weeks 8 and 9
