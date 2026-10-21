@@ -31,10 +31,10 @@ def saveTextFile(multiple, valueArray, value2):
     # For example: 5 with [1, 3, 5, 7] and value2 = 2
     #              gives 5*1*3*5*7 = 525, then 525 / 2 = 262.5
 
-    result = None
+    result = multiple
     # accumulate and multiply here
     for v in valueArray:
-        pass
+        result = result * v
 
     # TODO 2: Write the multiple used, the full list of values, and the
     # final answer into the file named by OUTFILE.
@@ -48,7 +48,19 @@ def saveTextFile(multiple, valueArray, value2):
     # Hint: opening a file in 'w' mode replaces whatever was there before.
     # Consider which mode you actually want.
 
-    pass
+    if value2 == 0:
+        print("Cannot divide by 0, nothing was saved")
+        return
+
+    result = result / value2
+
+    try:
+        with open(OUTFILE, 'a') as calcFile:
+            calcFile.write(f"Multiple: {multiple}\n")
+            calcFile.write(f"Values: {valueArray}\n")
+            calcFile.write(f"Answer: {result}\n")
+    except OSError as error:
+        print(f"Could not save to {OUTFILE}: {error}")
 
 
 def readTextFile(filename):
@@ -59,7 +71,15 @@ def readTextFile(filename):
     # TODO 4: Once you have the contents, print them out to the terminal.
     # Think about how to loop through them and print each one nicely.
 
-    pass
+    try:
+        with open(filename, 'r') as calcFile:
+            lines = calcFile.readlines()
+    except FileNotFoundError as Fnf:
+        print(f"Could not find file {Fnf.filename}")
+        return
+
+    for line in lines:
+        print(line.strip())
 
 
 def demo():
@@ -67,6 +87,8 @@ def demo():
 
     # TODO 5: Call saveTextFile with a value2 that is not zero, then
     # display the contents of the file in the terminal.
+    saveTextFile(5, [1, 3, 5, 7], 2)
+    readTextFile(OUTFILE)
 
 
 demo()

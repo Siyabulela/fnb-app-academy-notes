@@ -37,11 +37,15 @@ class Elephant(Animal):
     # passing name and age, then set self.trunkLength
 
     def __init__(self, name, age, trunkLength):
-        pass
+        super().__init__(name, age)
+        self.trunkLength = trunkLength
 
     # TODO 2: Override makeSound() so it:
     #   - calls the base class's makeSound() using super()
     #   - then prints "GORRRRRRR"
+    def makeSound(self):
+        super().makeSound()
+        print("GORRRRRRR")
 
 
 class ZOO:
@@ -53,12 +57,13 @@ class ZOO:
     # TODO 3: complete this method so animals can be added after the Zoo is created
 
     def addAnimal(self, addAnimal):
-        pass
+        self.animals.append(addAnimal)
 
     # TODO 4: complete this method so animals can be removed after creation
 
     def removeAnimal(self, addAnimal):
-        pass
+        if addAnimal in self.animals:
+            self.animals.remove(addAnimal)
 
 
 def demo():
@@ -76,6 +81,8 @@ def demo():
 
     # TODO 5: Create an instance of Elephant and add it to the zoo
     # using the addAnimal() method provided
+    E1 = Elephant("Ellie", 30, 2)
+    Z1.addAnimal(E1)
 
     # If correctly defined, this second loop should now also print
     # the elephant's info and its sound
